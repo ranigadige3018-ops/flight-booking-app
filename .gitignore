@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Firebase
+.firebase/
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
